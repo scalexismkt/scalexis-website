@@ -13,6 +13,11 @@
       "permanent": true
     },
     {
+      "source": "/blog-smart-bidding-exploration-2026.html",
+      "destination": "/smart-bidding-exploration",
+      "permanent": true
+    },
+    {
       "source": "/blog-ai-max-search-campaigns-2026.html",
       "destination": "/ai-max-for-search-campaigns",
       "permanent": true
@@ -57,6 +62,7 @@
     { "source": "/thank-you", "destination": "/thank-you.html" },
     { "source": "/terms-and-conditions", "destination": "/terms-and-conditions.html" },
     { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/smart-bidding-exploration", "destination": "/blog-smart-bidding-exploration-2026.html" },
     { "source": "/social-media-seo", "destination": "/blog-social-media-seo-2026.html" },
     { "source": "/ai-max-for-search-campaigns", "destination": "/blog-ai-max-search-campaigns-2026.html" },
     { "source": "/track-ai-traffic-in-ga4", "destination": "/blog-ai-traffic-ga4-2026.html" },
